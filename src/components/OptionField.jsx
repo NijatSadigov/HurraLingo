@@ -35,7 +35,7 @@ export default function OptionField({ field, value, onChange }) {
         <select
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          className="w-full cursor-pointer rounded-[13px] border-[1.5px] border-line-2 bg-white px-4 py-3.5 text-[15px] font-semibold text-ink outline-none focus:border-teal"
+          className="w-full cursor-pointer rounded-[13px] border-[1.5px] border-line-2 bg-white px-4 py-3.5 text-[15px] font-semibold text-ink outline-none focus:border-primary"
         >
           {field.options.map((o) => (
             <option key={o.value ?? o} value={o.value ?? o}>
@@ -60,7 +60,7 @@ export default function OptionField({ field, value, onChange }) {
                 className={[
                   'cursor-pointer rounded-xl border-[1.5px] px-[18px] py-2.5 text-sm font-bold transition-colors',
                   on
-                    ? 'border-teal bg-teal-tint-2 text-teal-deep'
+                    ? 'border-primary bg-primary-tint-2 text-primary-deep'
                     : 'border-line-2 bg-white text-body hover:bg-fill',
                 ].join(' ')}
               >

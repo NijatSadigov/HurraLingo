@@ -1,47 +1,62 @@
 @import 'tailwindcss';
 
-@theme {
-  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+/*
+ * Brand tokens lifted from hurralingo.com: Prompt for UI text, Comfortaa for the
+ * wordmark, and the site's five-colour set — pink CTA, yellow highlight, sky
+ * blue, lime, and deep plum — over a warm cream page.
+ */
+/* `static` so every brand token is emitted, not just the ones a class happens to
+   use — arbitrary values like bg-linear-[...,var(--color-accent)] need them present. */
+@theme static {
+  --font-sans: 'Prompt', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Comfortaa', 'Prompt', ui-sans-serif, sans-serif;
 
-  /* Brand */
-  --color-teal: #0fb6b6;
-  --color-teal-dark: #0a9494;
-  --color-teal-light: #12c7c7;
-  --color-teal-deep: #0a8f8f;
-  --color-coral: #f0584a;
-  --color-coral-light: #ff7a6b;
-  --color-coral-text: #ee4e40;
-  --color-coral-border: #ffd4ce;
-  --color-green: #18a96f;
-  --color-green-light: #2fcb8b;
-  --color-dot: #20c997;
-  --color-purple: #7c5cff;
+  /* Brand — primary action (the site's pink "Book a Free Trial" CTA) */
+  --color-primary: #ff4880;
+  --color-primary-dark: #e63a6f;
+  --color-primary-light: #ff6e9b;
+  --color-primary-deep: #d62e60;
+
+  /* Brand — yellow highlight, sky blue, lime, deep plum */
+  --color-accent: #ffc000;
+  --color-accent-dark: #e6a800;
+  --color-sky: #1ab9ff;
+  --color-sky-dark: #0fa3e6;
+  --color-lime: #abcd52;
+  --color-lime-light: #bcd96f;
+  --color-lime-dark: #93b441;
+  --color-plum: #271344;
+  --color-dot: #abcd52;
 
   /* Text */
-  --color-ink: #14282b;
-  --color-body: #4e6567;
-  --color-muted: #6e8082;
-  --color-muted-2: #7c8e90;
-  --color-faint: #8a9a9c;
-  --color-faint-2: #9aa9ab;
-  --color-disabled: #c4cfd0;
+  --color-ink: #271344;
+  --color-body: #4a4458;
+  --color-muted: #69727d;
+  --color-muted-2: #7c8490;
+  --color-faint: #9a9aa8;
+  --color-faint-2: #a9a9b6;
+  --color-disabled: #c9c7d2;
 
   /* Surfaces */
-  --color-app: #f4f7f8;
-  --color-fill: #f7fafa;
-  --color-fill-2: #fbfdfd;
-  --color-fill-3: #f1f5f5;
-  --color-fill-4: #eef4f4;
-  --color-teal-tint: #f1fafa;
-  --color-teal-tint-2: #e9f8f8;
+  --color-app: #fcf9f4;
+  --color-fill: #fbf8f3;
+  --color-fill-2: #fffdfa;
+  --color-fill-3: #f5f1ea;
+  --color-fill-4: #f0ebe2;
+  --color-primary-tint: #fff0f5;
+  --color-primary-tint-2: #ffe4ec;
+  --color-accent-tint: #fff7e0;
+  --color-sky-tint: #e8f7ff;
+  --color-lime-tint: #f1f7e2;
 
   /* Borders */
-  --color-line: #e7edee;
-  --color-line-2: #e1e8e9;
-  --color-line-3: #eaf0f0;
-  --color-line-4: #eef3f3;
-  --color-line-teal: #d6efef;
-  --color-line-green: #d6f0e4;
+  --color-line: #ede7dc;
+  --color-line-2: #e5ddd0;
+  --color-line-3: #f0eae0;
+  --color-line-4: #f2ece3;
+  --color-line-primary: #ffd3e1;
+  --color-line-accent: #ffe9b0;
+  --color-line-lime: #dce9bc;
 }
 
 * {

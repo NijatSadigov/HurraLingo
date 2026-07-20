@@ -6,8 +6,8 @@ export default function ApprovedPhase() {
   const ct = contentTypeOf(contentType)
 
   return (
-    <div className="ef-pop rounded-[20px] border border-line-green bg-white px-10 py-14 text-center shadow-[0_12px_30px_rgba(20,40,43,.05)]">
-      <div className="mx-auto mb-[22px] flex size-[76px] items-center justify-center rounded-full bg-[#E6F9F0] text-[38px]">
+    <div className="ef-pop rounded-[20px] border border-line-lime bg-white px-10 py-14 text-center shadow-[0_12px_30px_rgba(39,19,68,.05)]">
+      <div className="mx-auto mb-[22px] flex size-[76px] items-center justify-center rounded-full bg-[#F1F7E2] text-[38px]">
         ✅
       </div>
       <div className="mb-1.5 text-[22px] font-extrabold">Content approved!</div>
@@ -15,7 +15,7 @@ export default function ApprovedPhase() {
         Your {ct.title.toLowerCase()} (version {version}) is ready to share with your class.
       </div>
       <div className="flex justify-center gap-3">
-        <button className="cursor-pointer rounded-xl bg-linear-[135deg,var(--color-teal),var(--color-teal-dark)] px-6 py-[13px] text-[14.5px] font-extrabold text-white">
+        <button className="cursor-pointer rounded-xl bg-linear-[135deg,var(--color-primary),var(--color-primary-dark)] px-6 py-[13px] text-[14.5px] font-extrabold text-white">
           Download
         </button>
         <button

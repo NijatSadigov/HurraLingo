@@ -25,9 +25,9 @@ function OutputFrame({ agentId, compare }) {
     <div
       className="overflow-hidden rounded-[18px] border-2 bg-white transition-all"
       style={{
-        borderColor: compare && isSelected ? a.accent : '#E7EDEE',
+        borderColor: compare && isSelected ? a.accent : '#EDE7DC',
         boxShadow:
-          compare && isSelected ? `0 12px 28px ${a.accent}26` : '0 6px 18px rgba(20,40,43,.05)',
+          compare && isSelected ? `0 12px 28px ${a.accent}26` : '0 6px 18px rgba(39,19,68,.05)',
       }}
     >
       <div className="flex items-center justify-between border-b border-line-4 bg-fill-2 px-[18px] py-3.5">
@@ -57,10 +57,10 @@ function OutputFrame({ agentId, compare }) {
 
       {/* Stand-in for the generated-content iframe. */}
       <div
-        className="flex flex-col items-center justify-center gap-3 border-2 border-dashed border-[#D7E1E1] bg-[repeating-linear-gradient(45deg,#F4F8F8,#F4F8F8_12px,#EEF4F4_12px,#EEF4F4_24px)]"
+        className="flex flex-col items-center justify-center gap-3 border-2 border-dashed border-[#E5DDD0] bg-[repeating-linear-gradient(45deg,#FBF8F3,#FBF8F3_12px,#F5F1EA_12px,#F5F1EA_24px)]"
         style={{ height: compare ? 260 : 500 }}
       >
-        <div className="flex size-[52px] items-center justify-center rounded-[13px] border border-line-2 bg-white text-[25px] shadow-[0_6px_16px_rgba(20,40,43,.06)]">
+        <div className="flex size-[52px] items-center justify-center rounded-[13px] border border-line-2 bg-white text-[25px] shadow-[0_6px_16px_rgba(39,19,68,.06)]">
           {ct.icon}
         </div>
         <div className="rounded-lg border border-line bg-white px-3 py-1.5 text-[13px] font-semibold text-muted-2">
@@ -129,8 +129,8 @@ export default function PreviewPhase() {
           className={[
             'flex flex-1 items-center justify-center gap-2 rounded-[14px] p-4 text-[15.5px] font-extrabold',
             canApprove
-              ? 'cursor-pointer bg-linear-[135deg,var(--color-green-light),var(--color-green)] text-white shadow-[0_8px_20px_rgba(24,169,111,.3)]'
-              : 'cursor-not-allowed bg-[#DCE6E6] text-faint-2',
+              ? 'cursor-pointer bg-linear-[135deg,var(--color-lime-light),var(--color-lime)] text-white shadow-[0_8px_20px_rgba(171,205,82,.3)]'
+              : 'cursor-not-allowed bg-[#E5DDD0] text-faint-2',
           ].join(' ')}
         >
           <Check size={18} strokeWidth={3} />
@@ -139,7 +139,7 @@ export default function PreviewPhase() {
         </button>
         <button
           onClick={openFeedback}
-          className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-[14px] border-[1.5px] border-coral-border bg-white p-4 text-[15.5px] font-extrabold text-coral-text hover:bg-[#FFF7F6]"
+          className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-[14px] border-[1.5px] border-line-2 bg-white p-4 text-[15.5px] font-extrabold text-ink hover:bg-[#FFF0F5]"
         >
           ❌ Not quite right
         </button>

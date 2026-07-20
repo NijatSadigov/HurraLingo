@@ -7,7 +7,7 @@ export default function Step1LanguageFormat() {
 
   return (
     <div className="ef-fade flex max-w-[1000px] flex-col gap-6">
-      <div className="rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(20,40,43,.04),0_12px_30px_rgba(20,40,43,.05)]">
+      <div className="rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(39,19,68,.04),0_12px_30px_rgba(39,19,68,.05)]">
         <label htmlFor="language" className="mb-[9px] block text-[15px] font-bold">
           Which language teacher are you?
         </label>
@@ -18,7 +18,7 @@ export default function Step1LanguageFormat() {
           id="language"
           value={language}
           onChange={(e) => setLanguage(e.target.value)}
-          className="w-full max-w-[420px] cursor-pointer rounded-[13px] border-[1.5px] border-line-2 bg-white px-4 py-3.5 text-[15px] font-semibold text-ink outline-none focus:border-teal"
+          className="w-full max-w-[420px] cursor-pointer rounded-[13px] border-[1.5px] border-line-2 bg-white px-4 py-3.5 text-[15px] font-semibold text-ink outline-none focus:border-primary"
         >
           {LANGUAGES.map((l) => (
             <option key={l}>{l}</option>
@@ -41,8 +41,8 @@ export default function Step1LanguageFormat() {
                 className={[
                   'relative flex cursor-pointer flex-col gap-2 rounded-[18px] border-2 bg-white p-6 text-left transition-all',
                   selected
-                    ? 'border-teal shadow-[0_12px_28px_rgba(15,182,182,.18)]'
-                    : 'border-[#E9EFEF] shadow-[0_1px_2px_rgba(20,40,43,.04)] hover:border-line-2',
+                    ? 'border-primary shadow-[0_12px_28px_rgba(255,72,128,.18)]'
+                    : 'border-[#EDE7DC] shadow-[0_1px_2px_rgba(39,19,68,.04)] hover:border-line-2',
                 ].join(' ')}
               >
                 <div
@@ -54,7 +54,7 @@ export default function Step1LanguageFormat() {
                 <div className="mt-0.5 text-[17px] font-bold">{c.title}</div>
                 <div className="text-[13px] leading-[1.45] text-muted-2">{c.desc}</div>
                 {selected && (
-                  <div className="absolute top-4 right-4 flex size-[26px] items-center justify-center rounded-full bg-teal text-white">
+                  <div className="absolute top-4 right-4 flex size-[26px] items-center justify-center rounded-full bg-primary text-white">
                     <Check size={15} strokeWidth={3.5} />
                   </div>
                 )}

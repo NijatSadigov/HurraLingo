@@ -31,8 +31,8 @@ export default function FooterNav() {
             className={[
               'flex items-center gap-2 rounded-xl px-[30px] py-[13px] text-[15px] font-extrabold',
               blockedReason
-                ? 'cursor-not-allowed bg-[#DCE6E6] text-faint-2'
-                : 'cursor-pointer bg-linear-[135deg,var(--color-teal),var(--color-teal-dark)] text-white shadow-[0_8px_18px_rgba(15,182,182,.28)]',
+                ? 'cursor-not-allowed bg-[#E5DDD0] text-faint-2'
+                : 'cursor-pointer bg-linear-[135deg,var(--color-primary),var(--color-primary-dark)] text-white shadow-[0_8px_18px_rgba(255,72,128,.28)]',
             ].join(' ')}
           >
             Continue <ArrowRight size={16} />

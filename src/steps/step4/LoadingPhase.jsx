@@ -14,10 +14,10 @@ export default function LoadingPhase() {
   const ct = contentTypeOf(contentType)
 
   return (
-    <div className="rounded-[20px] border border-line bg-white px-10 py-14 text-center shadow-[0_12px_30px_rgba(20,40,43,.05)]">
+    <div className="rounded-[20px] border border-line bg-white px-10 py-14 text-center shadow-[0_12px_30px_rgba(39,19,68,.05)]">
       <div className="relative mx-auto mb-[26px] size-[72px]">
-        <div className="absolute inset-0 rounded-full border-6 border-[#E6F5F5]" />
-        <div className="ef-spin absolute inset-0 rounded-full border-6 border-transparent border-t-teal border-r-teal" />
+        <div className="absolute inset-0 rounded-full border-6 border-[#FFE4EC]" />
+        <div className="ef-spin absolute inset-0 rounded-full border-6 border-transparent border-t-primary border-r-primary" />
       </div>
       <div className="mb-1.5 text-xl font-extrabold">
         Generating your {ct.title.toLowerCase()}…
@@ -26,11 +26,11 @@ export default function LoadingPhase() {
       <div className="mx-auto max-w-[440px]">
         <div className="h-2.5 overflow-hidden rounded-full bg-fill-4">
           <div
-            className="h-full rounded-full bg-linear-[90deg,var(--color-teal),var(--color-teal-light)] transition-[width] duration-[130ms] ease-linear"
+            className="h-full rounded-full bg-linear-[90deg,var(--color-primary),var(--color-primary-light)] transition-[width] duration-[130ms] ease-linear"
             style={{ width: `${pct}%` }}
           />
         </div>
-        <div className="mt-2.5 text-[13px] font-bold text-teal">{pct}%</div>
+        <div className="mt-2.5 text-[13px] font-bold text-primary">{pct}%</div>
       </div>
     </div>
   )

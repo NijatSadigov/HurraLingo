@@ -10,7 +10,7 @@ export default function Step2ContentOptions() {
 
   return (
     <div className="ef-fade max-w-[760px]">
-      <div className="mb-[18px] flex items-center gap-3 rounded-[14px] border border-line-teal bg-teal-tint px-[18px] py-3.5">
+      <div className="mb-[18px] flex items-center gap-3 rounded-[14px] border border-line-primary bg-primary-tint px-[18px] py-3.5">
         <div
           className="flex size-10 items-center justify-center rounded-xl text-xl"
           style={{ background: `${ct.accent}1A` }}
@@ -25,7 +25,7 @@ export default function Step2ContentOptions() {
         </div>
       </div>
 
-      <div className="flex flex-col gap-7 rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(20,40,43,.04),0_12px_30px_rgba(20,40,43,.05)]">
+      <div className="flex flex-col gap-7 rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(39,19,68,.04),0_12px_30px_rgba(39,19,68,.05)]">
         {fields.map((f, i) => (
           <Fragment key={f.id}>
             {i > 0 && <div className="h-px bg-line-4" />}

@@ -5,9 +5,9 @@ import { CEFR_LEVELS, GRADES, THEMES, THEME_ICONS, filterTopics } from '../wizar
 import { useWizard } from '../wizard/WizardContext'
 
 const cardClass =
-  'rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(20,40,43,.04),0_12px_30px_rgba(20,40,43,.05)]'
+  'rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(39,19,68,.04),0_12px_30px_rgba(39,19,68,.05)]'
 const inputClass =
-  'w-full rounded-xl border-[1.5px] border-line-2 bg-white px-[15px] py-[13px] text-[15px] text-ink outline-none placeholder:text-[#A6B4B5] focus:border-teal'
+  'w-full rounded-xl border-[1.5px] border-line-2 bg-white px-[15px] py-[13px] text-[15px] text-ink outline-none placeholder:text-[#A9A9B6] focus:border-primary'
 const labelClass = 'mb-[9px] block text-sm font-bold'
 
 const kb = (bytes) =>
@@ -24,7 +24,7 @@ function LevelPills({ value, onChange, allowAny = true }) {
           className={[
             'cursor-pointer rounded-[11px] border-[1.5px] px-[15px] py-2 text-[13px] font-bold transition-colors',
             value === ''
-              ? 'border-teal bg-teal-tint-2 text-teal-deep'
+              ? 'border-primary bg-primary-tint-2 text-primary-deep'
               : 'border-line-2 bg-white text-faint hover:bg-fill',
           ].join(' ')}
         >
@@ -41,7 +41,7 @@ function LevelPills({ value, onChange, allowAny = true }) {
             className={[
               'cursor-pointer rounded-[11px] border-[1.5px] px-[15px] py-2 text-[13px] font-extrabold transition-colors',
               on
-                ? 'border-teal bg-teal text-white shadow-[0_4px_12px_rgba(15,182,182,.3)]'
+                ? 'border-primary bg-primary text-white shadow-[0_4px_12px_rgba(255,72,128,.3)]'
                 : 'border-line-2 bg-white text-body hover:bg-fill',
             ].join(' ')}
           >
@@ -60,7 +60,7 @@ function TopicRow({ row, selected, onSelect }) {
       className={[
         'flex w-full items-start gap-3.5 rounded-[15px] border-[1.5px] p-4 text-left transition-all',
         selected
-          ? 'border-teal bg-teal-tint shadow-[0_8px_20px_rgba(15,182,182,.14)]'
+          ? 'border-primary bg-primary-tint shadow-[0_8px_20px_rgba(255,72,128,.14)]'
           : 'border-line-3 bg-white hover:border-line-2 hover:bg-fill',
       ].join(' ')}
     >
@@ -71,7 +71,7 @@ function TopicRow({ row, selected, onSelect }) {
         <div className="flex items-center gap-2">
           <div className="text-[14.5px] font-bold text-ink">{row.topic}</div>
           {row.custom && (
-            <span className="rounded-md bg-[#F3EEFF] px-1.5 py-[2px] text-[10.5px] font-extrabold text-purple">
+            <span className="rounded-md bg-[#FFF7E0] px-1.5 py-[2px] text-[10.5px] font-extrabold text-ink">
               YOURS
             </span>
           )}
@@ -86,13 +86,13 @@ function TopicRow({ row, selected, onSelect }) {
               {tag}
             </span>
           ))}
-          <span className="rounded-md bg-teal-tint-2 px-2 py-[3px] text-[11px] font-extrabold text-teal-deep">
+          <span className="rounded-md bg-sky-tint px-2 py-[3px] text-[11px] font-extrabold text-sky-dark">
             {row.cefr}
           </span>
         </div>
       </div>
       {selected && (
-        <div className="flex size-[24px] shrink-0 items-center justify-center rounded-full bg-teal text-white">
+        <div className="flex size-[24px] shrink-0 items-center justify-center rounded-full bg-primary text-white">
           <Check size={14} strokeWidth={3.5} />
         </div>
       )}
@@ -178,8 +178,8 @@ function CustomTopicForm({ onCancel }) {
           className={[
             'flex items-center gap-2 rounded-xl px-[22px] py-3 text-[14.5px] font-extrabold',
             complete
-              ? 'cursor-pointer bg-linear-[135deg,var(--color-teal),var(--color-teal-dark)] text-white shadow-[0_8px_18px_rgba(15,182,182,.28)]'
-              : 'cursor-not-allowed bg-[#DCE6E6] text-faint-2',
+              ? 'cursor-pointer bg-linear-[135deg,var(--color-primary),var(--color-primary-dark)] text-white shadow-[0_8px_18px_rgba(255,72,128,.28)]'
+              : 'cursor-not-allowed bg-[#E5DDD0] text-faint-2',
           ].join(' ')}
         >
           <Plus size={16} strokeWidth={3} /> Add & use this topic
@@ -213,9 +213,9 @@ function Materials() {
 
       <button
         onClick={() => fileRef.current?.click()}
-        className="flex w-full cursor-pointer flex-col items-center gap-2 rounded-[15px] border-[1.5px] border-dashed border-line-2 bg-fill px-6 py-8 transition-colors hover:border-teal hover:bg-teal-tint"
+        className="flex w-full cursor-pointer flex-col items-center gap-2 rounded-[15px] border-[1.5px] border-dashed border-line-2 bg-fill px-6 py-8 transition-colors hover:border-primary hover:bg-primary-tint"
       >
-        <div className="flex size-11 items-center justify-center rounded-xl bg-white text-teal shadow-[0_4px_12px_rgba(20,40,43,.06)]">
+        <div className="flex size-11 items-center justify-center rounded-xl bg-white text-primary shadow-[0_4px_12px_rgba(39,19,68,.06)]">
           <Upload size={19} />
         </div>
         <div className="text-[14px] font-bold text-ink">Click to upload documents</div>
@@ -240,7 +240,7 @@ function Materials() {
               key={m.id}
               className="flex items-center gap-3 rounded-xl border border-line-3 bg-fill px-3.5 py-3"
             >
-              <div className="flex size-9 shrink-0 items-center justify-center rounded-[10px] bg-white text-coral">
+              <div className="flex size-9 shrink-0 items-center justify-center rounded-[10px] bg-white text-primary">
                 <FileText size={17} />
               </div>
               <div className="min-w-0 flex-1">
@@ -250,7 +250,7 @@ function Materials() {
               <button
                 onClick={() => removeMaterial(m.id)}
                 aria-label={`Remove ${m.name}`}
-                className="flex size-8 cursor-pointer items-center justify-center rounded-lg bg-white text-faint hover:text-coral"
+                className="flex size-8 cursor-pointer items-center justify-center rounded-lg bg-white text-faint hover:text-primary"
               >
                 <X size={15} />
               </button>
@@ -351,7 +351,7 @@ export default function Step3TopicMaterials() {
           {!adding && (
             <button
               onClick={() => setAdding(true)}
-              className="flex cursor-pointer items-center gap-1.5 text-[13px] font-extrabold text-teal-deep hover:underline"
+              className="flex cursor-pointer items-center gap-1.5 text-[13px] font-extrabold text-primary-deep hover:underline"
             >
               <Plus size={15} strokeWidth={3} /> Add your own
             </button>
@@ -386,7 +386,7 @@ export default function Step3TopicMaterials() {
 
       <div className={cardClass}>
         <label htmlFor="notes" className="mb-[9px] block text-[15px] font-bold">
-          Extra notes <span className="font-medium text-[#A6B4B5]">— optional</span>
+          Extra notes <span className="font-medium text-[#A9A9B6]">— optional</span>
         </label>
         <div className="mb-3 text-[13px] text-faint">
           Anything else the AI should know about your class.
@@ -421,8 +421,8 @@ export default function Step3TopicMaterials() {
       </div>
 
       {selectedTopic && (
-        <div className="flex items-center gap-2.5 rounded-[14px] border border-line-teal bg-teal-tint px-[18px] py-3.5 text-[13.5px]">
-          <Check size={16} strokeWidth={3} className="shrink-0 text-teal" />
+        <div className="flex items-center gap-2.5 rounded-[14px] border border-line-primary bg-primary-tint px-[18px] py-3.5 text-[13.5px]">
+          <Check size={16} strokeWidth={3} className="shrink-0 text-primary" />
           <span className="font-semibold text-body">
             Teaching <strong className="font-extrabold text-ink">{selectedTopic.topic}</strong> ·{' '}
             {selectedTopic.grade} · {selectedTopic.cefr}

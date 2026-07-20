@@ -9,7 +9,7 @@ export default function TopBar() {
     <div className="px-11 pt-[26px]">
       <div className="mb-5 flex items-center justify-between">
         <div>
-          <div className="mb-[5px] text-[13px] font-semibold tracking-[.03em] text-teal">
+          <div className="mb-[5px] text-[13px] font-semibold tracking-[.03em] text-primary">
             STEP {step} OF 4
           </div>
           <div className="text-[27px] font-extrabold tracking-[-.025em]">{title}</div>
@@ -26,7 +26,7 @@ export default function TopBar() {
           <div
             key={n}
             className={`h-1.5 flex-1 rounded-full transition-colors duration-300 ${
-              n <= step ? 'bg-linear-[90deg,var(--color-teal),var(--color-teal-light)]' : 'bg-[#E4ECEC]'
+              n <= step ? 'bg-linear-[90deg,var(--color-primary),var(--color-primary-light)]' : 'bg-[#F0EBE2]'
             }`}
           />
         ))}

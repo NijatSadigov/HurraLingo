@@ -14,7 +14,7 @@ export default function PillToggle({ options, value, onChange }) {
             className={[
               'cursor-pointer rounded-[9px] px-5 py-[9px] text-sm font-bold transition-colors',
               selected
-                ? 'bg-white text-teal-deep shadow-[0_2px_6px_rgba(20,40,43,.1)]'
+                ? 'bg-white text-primary-deep shadow-[0_2px_6px_rgba(39,19,68,.1)]'
                 : 'bg-transparent text-faint',
             ].join(' ')}
           >

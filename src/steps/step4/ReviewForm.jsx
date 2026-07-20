@@ -25,7 +25,7 @@ function VariantPicker({ agentId }) {
       <select
         value={variants[agentId]}
         onChange={(e) => setVariant(agentId, e.target.value)}
-        className="ml-auto cursor-pointer rounded-lg border-[1.5px] border-line-2 bg-white px-2.5 py-1.5 text-[12.5px] font-semibold text-ink outline-none focus:border-teal"
+        className="ml-auto cursor-pointer rounded-lg border-[1.5px] border-line-2 bg-white px-2.5 py-1.5 text-[12.5px] font-semibold text-ink outline-none focus:border-primary"
       >
         {VARIANTS[agentId].map((v) => (
           <option key={v.id} value={v.id}>
@@ -75,7 +75,7 @@ export default function ReviewForm() {
   ]
 
   return (
-    <div className="rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(20,40,43,.04),0_12px_30px_rgba(20,40,43,.05)]">
+    <div className="rounded-[20px] border border-line bg-white p-8 shadow-[0_1px_2px_rgba(39,19,68,.04),0_12px_30px_rgba(39,19,68,.05)]">
       <div className="mb-1 text-lg font-extrabold">Review your lesson</div>
       <div className="mb-6 text-sm text-muted-2">
         Everything looks good? Generate the content when you're ready.
@@ -121,7 +121,7 @@ export default function ReviewForm() {
       <div className="mt-[26px] border-t border-line-4 pt-6">
         <div className="mb-1 flex items-center gap-2">
           <div className="text-sm font-bold">AI model</div>
-          <div className="rounded-md bg-[#F1EEFF] px-2 py-[3px] text-[10.5px] font-bold tracking-[.04em] text-purple">
+          <div className="rounded-md bg-[#FFF7E0] px-2 py-[3px] text-[10.5px] font-bold tracking-[.04em] text-ink">
             DEV DEMO
           </div>
         </div>
@@ -138,7 +138,7 @@ export default function ReviewForm() {
                 className="relative flex cursor-pointer items-center gap-[11px] rounded-[14px] border-2 p-4 transition-all"
                 style={{
                   background: selected ? `${m.accent}12` : '#fff',
-                  borderColor: selected ? m.accent : '#E9EFEF',
+                  borderColor: selected ? m.accent : '#EDE7DC',
                 }}
               >
                 <div
@@ -171,7 +171,7 @@ export default function ReviewForm() {
 
       <button
         onClick={w.generate}
-        className="mt-6 flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-[14px] bg-linear-[135deg,var(--color-coral-light),var(--color-coral)] p-[17px] text-base font-extrabold tracking-[.01em] text-white shadow-[0_10px_24px_rgba(240,88,74,.32)]"
+        className="mt-6 flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-[14px] bg-linear-[135deg,var(--color-primary-light),var(--color-primary)] p-[17px] text-base font-extrabold tracking-[.01em] text-white shadow-[0_10px_24px_rgba(255,72,128,.32)]"
       >
         <Sparkles size={18} />
         {w.model === 'both' ? 'Generate with both agents' : 'Generate Content'}

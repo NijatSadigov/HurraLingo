@@ -13,15 +13,15 @@ function StepButton({ s }) {
       disabled={s.n > step}
       className={[
         'flex w-full items-center gap-[13px] rounded-[13px] p-3 text-left transition-colors',
-        active ? 'bg-teal-tint-2' : 'bg-transparent',
+        active ? 'bg-primary-tint-2' : 'bg-transparent',
         s.n > step ? 'cursor-not-allowed opacity-55' : 'cursor-pointer hover:bg-fill-3',
       ].join(' ')}
     >
       <div
         className={[
           'flex size-[30px] shrink-0 items-center justify-center rounded-[9px] text-sm font-extrabold',
-          done && 'bg-teal text-white',
-          active && 'bg-teal text-white shadow-[0_4px_10px_rgba(15,182,182,.35)]',
+          done && 'bg-primary text-white',
+          active && 'bg-primary text-white shadow-[0_4px_10px_rgba(255,72,128,.35)]',
           !done && !active && 'bg-line-4 text-faint-2',
         ]
           .filter(Boolean)
@@ -30,7 +30,7 @@ function StepButton({ s }) {
         {done ? <Check size={16} strokeWidth={3} /> : s.n}
       </div>
       <div className="leading-[1.25]">
-        <div className={`text-[14.5px] font-bold ${active ? 'text-teal-deep' : 'text-ink'}`}>
+        <div className={`text-[14.5px] font-bold ${active ? 'text-primary-deep' : 'text-ink'}`}>
           {s.title}
         </div>
         <div className="text-xs font-medium text-faint-2">{s.sub}</div>
@@ -43,11 +43,11 @@ export default function Sidebar() {
   return (
     <aside className="flex w-72 shrink-0 flex-col gap-[34px] border-r border-line bg-white px-[22px] py-7">
       <div className="flex items-center gap-[11px] px-1.5">
-        <div className="flex size-[38px] items-center justify-center rounded-[11px] bg-linear-[135deg,var(--color-teal),var(--color-teal-dark)] shadow-[0_6px_16px_rgba(15,182,182,.32)]">
+        <div className="flex size-[38px] items-center justify-center rounded-[11px] bg-linear-[135deg,var(--color-primary),var(--color-primary-dark)] shadow-[0_6px_16px_rgba(255,72,128,.32)]">
           <div className="size-[15px] rotate-45 rounded-[4px] bg-white" />
         </div>
         <div>
-          <div className="text-lg font-extrabold tracking-[-.02em]">HurraLingo</div>
+          <div className="font-display text-lg font-bold tracking-[-.01em]">HurraLingo</div>
           <div className="text-[11px] font-semibold tracking-[.04em] text-faint">
             CONTENT STUDIO
           </div>
@@ -65,8 +65,8 @@ export default function Sidebar() {
         </div>
       </div>
 
-      <div className="mt-auto rounded-[14px] border border-line-teal bg-teal-tint p-4">
-        <div className="mb-1 flex items-center gap-1.5 text-[13px] font-bold text-teal-deep">
+      <div className="mt-auto rounded-[14px] border border-line-accent bg-accent-tint p-4">
+        <div className="mb-1 flex items-center gap-1.5 text-[13px] font-bold text-ink">
           <Sparkles size={14} /> Pro tip
         </div>
         <div className="text-[12.5px] leading-normal text-body">
@@ -75,7 +75,7 @@ export default function Sidebar() {
       </div>
 
       <div className="flex items-center gap-2.5 px-1.5">
-        <div className="flex size-[34px] items-center justify-center rounded-full bg-[#FFE7E2] text-sm font-bold text-coral">
+        <div className="flex size-[34px] items-center justify-center rounded-full bg-[#FFF7E0] text-sm font-bold text-primary">
           MR
         </div>
         <div className="leading-[1.2]">

@@ -14,12 +14,13 @@ export const HEADERS = {
 
 export const LANGUAGES = ['English', 'Spanish', 'French', 'German', 'Arabic', 'Mandarin']
 
+// Accents cycle through the HurraLingo brand set so the cards read as one family.
 export const CONTENT_TYPES = [
-  { id: 'game', icon: '🎮', title: 'Game', desc: 'Interactive play-based activity', accent: '#0FB6B6' },
-  { id: 'quiz', icon: '📝', title: 'Quiz', desc: 'Question set with scoring', accent: '#7C5CFF' },
-  { id: 'narrative', icon: '📖', title: 'Narrative Document', desc: 'Story-driven reading passage', accent: '#F0584A' },
-  { id: 'presentation', icon: '🖥️', title: 'Presentation', desc: 'Slide deck for the classroom', accent: '#F4A017' },
-  { id: 'pdf', icon: '📄', title: 'PDF Summary', desc: 'Printable one-page recap', accent: '#2FA8C9' },
+  { id: 'game', icon: '🎮', title: 'Game', desc: 'Interactive play-based activity', accent: '#FF4880' },
+  { id: 'quiz', icon: '📝', title: 'Quiz', desc: 'Question set with scoring', accent: '#1AB9FF' },
+  { id: 'narrative', icon: '📖', title: 'Narrative Document', desc: 'Story-driven reading passage', accent: '#FFC000' },
+  { id: 'presentation', icon: '🖥️', title: 'Presentation', desc: 'Slide deck for the classroom', accent: '#ABCD52' },
+  { id: 'pdf', icon: '📄', title: 'PDF Summary', desc: 'Printable one-page recap', accent: '#271344' },
 ]
 
 /**
@@ -217,17 +218,17 @@ export const OPTION_SCHEMA = {
 }
 
 export const PALETTES = [
-  { name: 'Bright', colors: ['#0FB6B6', '#FF6B5E', '#F4B740'] },
-  { name: 'Pastel', colors: ['#A8DADC', '#FFB5A7', '#FCD5CE'] },
-  { name: 'Dark', colors: ['#22333B', '#5E503F', '#0A9396'] },
-  { name: 'Ocean', colors: ['#023E8A', '#0077B6', '#48CAE4'] },
-  { name: 'Sunset', colors: ['#FF7B00', '#F94144', '#9D4EDD'] },
+  { name: 'HurraLingo', colors: ['#FF4880', '#FFC000', '#1AB9FF'] },
+  { name: 'Playful', colors: ['#ABCD52', '#FFC000', '#FF4880'] },
+  { name: 'Pastel', colors: ['#FFD3E1', '#FFE9B0', '#CDEDFF'] },
+  { name: 'Deep', colors: ['#271344', '#FF4880', '#1AB9FF'] },
+  { name: 'Sunset', colors: ['#FF7B00', '#FF4880', '#FFC000'] },
 ]
 
 export const MODELS = [
   { id: 'claude', name: 'Claude', tag: 'Primary', accent: '#C96442' },
   { id: 'gemini', name: 'Gemini', tag: 'Primary', accent: '#3B7DED' },
-  { id: 'both', name: 'Both agents', tag: 'Compare output', accent: '#7C5CFF' },
+  { id: 'both', name: 'Both agents', tag: 'Compare output', accent: '#271344' },
 ]
 
 export const VARIANTS = {

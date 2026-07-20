@@ -9,7 +9,7 @@ export default function FeedbackModal() {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[rgba(18,34,36,.5)] p-6 backdrop-blur-[3px] [animation:ef-fade_.2s_ease]"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[rgba(39,19,68,.5)] p-6 backdrop-blur-[3px] [animation:ef-fade_.2s_ease]"
       onClick={closeFeedback}
     >
       <div
@@ -18,7 +18,7 @@ export default function FeedbackModal() {
       >
         <div className="mb-2 flex items-start justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="flex size-11 items-center justify-center rounded-xl bg-[#FFECE9] text-[22px]">
+            <div className="flex size-11 items-center justify-center rounded-xl bg-[#FFF0F5] text-[22px]">
               💬
             </div>
             <div className="text-[19px] font-extrabold">Request changes</div>
@@ -42,7 +42,7 @@ export default function FeedbackModal() {
           value={feedbackText}
           onChange={(e) => setFeedbackText(e.target.value)}
           placeholder="e.g. Make the vocabulary simpler and add more visuals for the mascot…"
-          className="min-h-[120px] w-full resize-y rounded-[13px] border-[1.5px] border-line-2 px-3.5 py-3.5 text-[15px] leading-normal text-ink outline-none placeholder:text-[#A6B4B5] focus:border-teal"
+          className="min-h-[120px] w-full resize-y rounded-[13px] border-[1.5px] border-line-2 px-3.5 py-3.5 text-[15px] leading-normal text-ink outline-none placeholder:text-[#A9A9B6] focus:border-primary"
         />
         <div className="mt-[22px] flex gap-3">
           <button
@@ -53,7 +53,7 @@ export default function FeedbackModal() {
           </button>
           <button
             onClick={regenerate}
-            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-xl bg-linear-[135deg,var(--color-coral-light),var(--color-coral)] p-3.5 text-[15px] font-extrabold text-white shadow-[0_8px_20px_rgba(240,88,74,.3)]"
+            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-xl bg-linear-[135deg,var(--color-primary-light),var(--color-primary)] p-3.5 text-[15px] font-extrabold text-white shadow-[0_8px_20px_rgba(255,72,128,.3)]"
           >
             <RefreshCw size={16} /> Regenerate
           </button>
