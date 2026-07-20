@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand */
+  --color-teal: #0fb6b6;
+  --color-teal-dark: #0a9494;
+  --color-teal-light: #12c7c7;
+  --color-teal-deep: #0a8f8f;
+  --color-coral: #f0584a;
+  --color-coral-light: #ff7a6b;
+  --color-coral-text: #ee4e40;
+  --color-coral-border: #ffd4ce;
+  --color-green: #18a96f;
+  --color-green-light: #2fcb8b;
+  --color-dot: #20c997;
+  --color-purple: #7c5cff;
+
+  /* Text */
+  --color-ink: #14282b;
+  --color-body: #4e6567;
+  --color-muted: #6e8082;
+  --color-muted-2: #7c8e90;
+  --color-faint: #8a9a9c;
+  --color-faint-2: #9aa9ab;
+  --color-disabled: #c4cfd0;
+
+  /* Surfaces */
+  --color-app: #f4f7f8;
+  --color-fill: #f7fafa;
+  --color-fill-2: #fbfdfd;
+  --color-fill-3: #f1f5f5;
+  --color-fill-4: #eef4f4;
+  --color-teal-tint: #f1fafa;
+  --color-teal-tint-2: #e9f8f8;
+
+  /* Borders */
+  --color-line: #e7edee;
+  --color-line-2: #e1e8e9;
+  --color-line-3: #eaf0f0;
+  --color-line-4: #eef3f3;
+  --color-line-teal: #d6efef;
+  --color-line-green: #d6f0e4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes ef-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ef-pop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes ef-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.ef-spin {
+  animation: ef-spin 0.9s linear infinite;
+}
+.ef-pop {
+  animation: ef-pop 0.3s ease;
+}
+.ef-fade {
+  animation: ef-fade 0.3s ease;
+}
